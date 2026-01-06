@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trà sạch Thái Nguyên - Sống Xanh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#722ed1',
+                        secondary: '#52c41a'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?auto=format&fit=crop&q=80&w=1920'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-white">
+    <nav class="fixed w-full bg-white/90 backdrop-blur shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-primary">Trà sạch Thái Nguyên</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#">Dashboard</a>
+                <a href="#">Người dùng</a>
+                <a href="#">Thống kê</a>
+                <a href="#">Cài đặt</a>
+                <a href="#">Báo cáo</a>
+            </div>
+            <button class="bg-primary text-white px-6 py-2 rounded-lg font-bold">Đặt mua ngay</button>
+        </div>
+    </nav>
+
+    <section class="hero-bg h-[80vh] flex items-center text-white px-4 pt-16">
+        <div class="max-w-7xl mx-auto w-full">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Hương Vị Thuần Khiết<br>Đồi Chè Nghìn Năm</h1>
+            <p class="text-xl text-gray-200 mb-8 max-w-2xl">Trà sạch Thái Nguyên - Tận hưởng phong cách sống xanh, an lành cho sức khỏe từ tâm.</p>
+            <div class="flex space-x-4">
+                <button class="bg-primary px-8 py-4 rounded-full font-bold text-lg">Khám phá</button>
+                <button class="border border-white px-8 py-4 rounded-full font-bold text-lg"><i class="fas fa-play mr-2"></i> Quy trình</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div>
+                <i class="fas fa-leaf text-4xl text-primary mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">100% Thuần Khiết</h3>
+                <p class="text-gray-600">Trà sạch, không hóa chất bảo quản.</p>
+            </div>
+            <div>
+                <i class="fas fa-shield-alt text-4xl text-primary mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Nông Nghiệp Bền Vững</h3>
+                <p class="text-gray-600">Quy trình canh tác thuận tự nhiên.</p>
+            </div>
+            <div>
+                <i class="fas fa-recycle text-4xl text-primary mb-6"></i>
+                <h3 class="text-xl font-bold mb-4">Bao Bì Thân Thiện</h3>
+                <p class="text-gray-600">Vật liệu tái chế, thiết kế sang trọng.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-50 py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Sản Phẩm Đặc Sản</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=400" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg">Trà Đinh Thượng Hạng</h4>
+                        <p class="text-primary font-bold text-xl mt-2">1.200.000đ</p>
+                        <button class="w-full bg-primary text-white py-2 rounded mt-4">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=400" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg">Trà Nõn Tôm</h4>
+                        <p class="text-primary font-bold text-xl mt-2">450.000đ</p>
+                        <button class="w-full bg-primary text-white py-2 rounded mt-4">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544787210-2211d44b1368?auto=format&fit=crop&w=400" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h4 class="font-bold text-lg">Trà Móc Câu</h4>
+                        <p class="text-primary font-bold text-xl mt-2">250.000đ</p>
+                        <button class="w-full bg-primary text-white py-2 rounded mt-4">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold mb-6">Trà sạch Thái Nguyên</h3>
+                <p class="text-gray-400">Số điện thoại: 0766771509</p>
+                <p class="text-gray-400">Email: trasach@gmail.com</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Menu</h4>
+                <ul class="text-gray-400 space-y-2">
+                    <li>Dashboard</li>
+                    <li>Thống kê</li>
+                    <li>Cài đặt</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">Mạng xã hội</h4>
+                <div class="flex space-x-4 text-2xl">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
